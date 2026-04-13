@@ -2,8 +2,8 @@ Linux Environment Setup Project
 
 # Overview:
   
-This project is a simple Linux environment setup that i built to practice system administration basics.
-It includes working with users, logging, scripts, permissions, and backups.
+This project is a simple Linux environment setup that I built to practice system administration basics.
+It includes working with users, logging, Bash scripting, permissions, and basic backup operations.
 
 # What I Did:
   
@@ -28,8 +28,9 @@ Run the setup script: ./scripts/setup.sh
 
 # Example Output:
 
-Logs are stored in: logs/setup.log
-Backup is created in: backups/data
+ + Folders are created automatically
+ + A data file is generated if it does not exist
+ + A log file is updated with timestamps
 
 # What I Learned:
 
@@ -37,10 +38,10 @@ Backup is created in: backups/data
  2. User and permission control
  3. Bash scripting 
  4. Logging and debugging
- 5. System structure design
+ 5. Structuring a simple system project
 
 # Future Improvements:
  
  + Add automated scheduled backups (cron jobs)
  + Add error handling to the script 
-
+ + Make the script more dynamic and flexible
