@@ -26,12 +26,12 @@ It includes working with users, logging, scripts, permissions, and backups.
  
 Run the setup script: ./scripts/setup.sh
 
-# Example Output
+# Example Output:
 
 Logs are stored in: logs/setup.log
 Backup is created in: backups/data
 
-# What I Learned!
+# What I Learned:
 
  1. Linux commands and file management
  2. User and permission control
@@ -39,8 +39,8 @@ Backup is created in: backups/data
  4. Logging and debugging
  5. System structure design
 
-# Future Improvements
+# Future Improvements:
  
-  Add automated scheduled backups (cron jobs)
-  Add error handling to the script 
+ + Add automated scheduled backups (cron jobs)
+ + Add error handling to the script 
 

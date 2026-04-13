@@ -1,17 +1,20 @@
 #!/bin/bash
 
-echo "=========================="
 echo "Starting setup..."
-echo "=========================="
+ 
+# create folders safely 
+mkdir -p logs backups data
 
-echo "$(date) - Setting up project..." >> logs/setup.log
+echo "Folders created"
 
-mkdir -p backups
+# check if file exists before writing
 
-cp -r data backups/
+if [ ! -f data/info.txt ]; then
+	echo "project started" > data/info.txt
+	echo "Data file created"
+else
+	echo "Data file already exists"
+fi
 
-echo "$(date) - Data backed up" >> logs/setup.log
-
-echo "=========================="
-echo "Setup completed!"
-echo "=========================="
+# logging
+echo "Setup completetd at $(date)" >> logs/setup.log
